@@ -102,7 +102,7 @@
             // 
             // button1
             // 
-            this.button1.BackColor = System.Drawing.Color.Silver;
+            this.button1.BackColor = System.Drawing.Color.DarkGray;
             this.button1.Font = new System.Drawing.Font("Consolas", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.Location = new System.Drawing.Point(323, 273);
             this.button1.Name = "button1";
@@ -126,6 +126,7 @@
             this.Controls.Add(this.textBoxInput1);
             this.Name = "FrmCalculator";
             this.Text = "FrmCalculator";
+            this.Load += new System.EventHandler(this.FrmCalculator_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

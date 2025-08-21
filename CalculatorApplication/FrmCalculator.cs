@@ -16,5 +16,10 @@ namespace CalculatorApplication
         {
             InitializeComponent();
         }
+
+        private void FrmCalculator_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
