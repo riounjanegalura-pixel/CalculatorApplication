@@ -6,8 +6,12 @@ using System.Threading.Tasks;
 
 namespace CalculatorApplication
 {
-    class CalculatorClass
-    {
 
+    public delegate T Formula<T>(T x, T y);
+
+    public class CalculatorClass
+    {
+      
     }
 }
+
