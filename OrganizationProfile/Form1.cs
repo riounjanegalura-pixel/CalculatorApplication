@@ -8,11 +8,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace BasicQueuingCashier
+namespace OrganizationProfile
 {
-    public partial class CashierWindowQueuForm: Form
+    public partial class Form1: Form
     {
-        public CashierWindowQueuForm()
+        public Form1()
         {
             InitializeComponent();
         }

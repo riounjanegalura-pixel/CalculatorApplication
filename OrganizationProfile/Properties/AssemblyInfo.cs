@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("BasicQueuingCashier")]
+[assembly: AssemblyTitle("OrganizationProfile")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("BasicQueuingCashier")]
+[assembly: AssemblyProduct("OrganizationProfile")]
 [assembly: AssemblyCopyright("Copyright ©  2025")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("261ca06b-a35f-4271-8db8-47d7a72a1430")]
+[assembly: Guid("0e5e4bff-a12a-4bf2-94a3-522a34c74062")]
 
 // Version information for an assembly consists of the following four values:
 //

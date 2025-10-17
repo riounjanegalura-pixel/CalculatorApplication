@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace BasicQueuingCashier.Properties
+namespace OrganizationProfile.Properties
 {
 
 

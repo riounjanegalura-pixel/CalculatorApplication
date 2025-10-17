@@ -8,11 +8,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace BasicQueuingCashier
+namespace LabExerCreatingTextFile
 {
-    public partial class QueungForm: Form
+    public partial class Form1: Form
     {
-        public QueungForm()
+        public Form1()
         {
             InitializeComponent();
         }
